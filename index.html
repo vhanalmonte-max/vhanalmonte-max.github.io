@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanessa Almonte Ramoneda | Portfolio</title>
+<style>
+:root {
+  --burgundy: #58101F;
+  --gold: #E8BD55;
+  --cream: #F8F5EF;
+  --dark: #292929;
+  --muted: #716B67;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--dark);
+  background: var(--cream);
+  line-height: 1.7;
+}
+nav {
+  background: var(--burgundy);
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-weight: bold; letter-spacing: 1px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  background: var(--burgundy);
+  color: white;
+  padding: 105px 10% 115px;
+}
+.hero small {
+  color: var(--gold);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1.1;
+  max-width: 850px;
+  margin: 20px 0;
+}
+.hero p {
+  max-width: 680px;
+  color: #eee2df;
+  font-size: 17px;
+}
+.hero .specialties {
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-top: 28px;
+}
+section { padding: 75px 10%; }
+.section-label {
+  color: var(--burgundy);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: bold;
+}
+h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: var(--burgundy);
+  margin: 8px 0 28px;
+}
+.intro { max-width: 850px; font-size: 18px; }
+.light { background: white; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+.card {
+  background: white;
+  padding: 26px;
+  border-top: 3px solid var(--gold);
+  box-shadow: 0 5px 20px #00000008;
+}
+.light .card { background: var(--cream); }
+.card h3 { color: var(--burgundy); margin-top: 0; }
+.date { color: var(--muted); font-size: 14px; }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.skills span {
+  background: white;
+  border: 1px solid #e7ded4;
+  padding: 9px 15px;
+  font-size: 14px;
+}
+.project-number {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+.education { border-left: 3px solid var(--gold); padding-left: 22px; }
+.contact {
+  background: var(--burgundy);
+  color: white;
+}
+.contact h2 { color: white; }
+.contact a { color: var(--gold); text-decoration: none; }
+.contact p { margin: 10px 0; }
+footer {
+  background: #350912;
+  color: #e8d9d7;
+  text-align: center;
+  padding: 22px;
+  font-size: 13px;
+}
+@media(max-width:650px) {
+  nav { padding: 18px 6%; }
+  nav a { margin: 0 10px 0 0; }
+  .hero { padding: 75px 7%; }
+  section { padding: 55px 7%; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">VANESSA RAMONEDA</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <small>Professional Portfolio</small>
+  <h1>Vanessa Almonte Ramoneda</h1>
+  <p>
+    Program and Operations Professional with experience in institutional
+    administration, project development, information management, digital
+    systems, and organizational initiatives.
+  </p>
+  <p class="specialties">
+    PROGRAM DEVELOPMENT &nbsp;|&nbsp; PROJECT COORDINATION &nbsp;|&nbsp;
+    DIGITAL SYSTEMS &nbsp;|&nbsp; ADMINISTRATIVE OPERATIONS
+  </p>
+</header>
+
+<section id="about">
+  <div class="section-label">01 / About</div>
+  <h2>Turning Ideas Into Workable Systems</h2>
+  <p class="intro">
+    I am a program and operations professional with experience in institutional
+    administration, project development, information management, digital
+    systems, and organizational initiatives. I specialize in developing
+    practical solutions, organizing processes, coordinating projects, and
+    transforming ideas into structured and workable systems.
+  </p>
+</section>
+
+<section class="light" id="experience">
+  <div class="section-label">02 / Professional Background</div>
+  <h2>Work Experience</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Officer-in-Charge (OIC) / Administrator</h3>
+      <p class="date">Kingsville Advanced School Inc. | August 2023 – Present</p>
+      <ul>
+        <li>Manage day-to-day program operations and administrative coordination.</li>
+        <li>Organize learner records and institutional databases.</li>
+        <li>Support operational planning, implementation, and monitoring.</li>
+        <li>Develop operational systems, documentation, and workflows.</li>
+        <li>Coordinate stakeholder communication and program support.</li>
+        <li>Contribute to quality assurance and institutional initiatives.</li>
+        <li>Support social media management and digital information dissemination.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Facilitator</h3>
+      <p class="date">Kingsville Advanced School Inc. | June 2018 – July 2023</p>
+      <ul>
+        <li>Facilitated instruction and supported learner development.</li>
+        <li>Prepared instructional materials and learning resources.</li>
+        <li>Monitored learner progress and maintained academic records.</li>
+        <li>Developed assessment and instructional strategies.</li>
+        <li>Provided academic support to learners with diverse needs.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-label">03 / Capabilities</div>
+  <h2>Core Competencies</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Program & Operations Management</h3>
+      <p>Program administration, operational planning, process development, implementation, and monitoring.</p>
+    </article>
+    <article class="card">
+      <h3>Project Development & Coordination</h3>
+      <p>Conceptualization, project planning, stakeholder coordination, and progress monitoring.</p>
+    </article>
+    <article class="card">
+      <h3>Administrative Management</h3>
+      <p>Records management, documentation, reporting, database organization, and information management.</p>
+    </article>
+    <article class="card">
+      <h3>Digital Systems</h3>
+      <p>MIS conceptualization, requirements and workflow design, AI-assisted development, and platform management.</p>
+    </article>
+    <article class="card">
+      <h3>Social Media & Digital Communications</h3>
+      <p>Content planning, content creation, copywriting, basic graphic design, audience engagement, and page monitoring.</p>
+    </article>
+    <article class="card">
+      <h3>Quality Assurance & Institutional Development</h3>
+      <p>QA documentation, policy and procedure development, process standardization, and continuous improvement.</p>
+    </article>
+    <article class="card">
+      <h3>Instructional & Content Development</h3>
+      <p>Learning resources, curriculum-aligned content, assessment design, and digital learning materials.</p>
+    </article>
+  </div>
+</section>
+
+<section class="light" id="projects">
+  <div class="section-label">04 / Selected Work</div>
+  <h2>Projects & Initiatives</h2>
+  <div class="grid">
+    <article class="card">
+      <div class="project-number">01</div>
+      <h3>EduKahon Operations Manual</h3>
+      <p>Conceptualized, developed, and authored an operations manual documenting program policies, procedures, implementation guidelines, and workflows.</p>
+    </article>
+    <article class="card">
+      <div class="project-number">02</div>
+      <h3>EduKahon Management Information System</h3>
+      <p>Conceptualized and designed an information-management system, including requirements, functional specifications, database structure, and operational workflows. AI-assisted coding supported technical development.</p>
+    </article>
+    <article class="card">
+      <div class="project-number">03</div>
+      <h3>Kingsville Digital Library</h3>
+      <p>Contributed to a digital library initiative designed to organize institutional learning resources and provide a structured reading environment.</p>
+    </article>
+    <article class="card">
+      <div class="project-number">04</div>
+      <h3>Digital Learning Resources</h3>
+      <p>Developed curriculum-aligned modules, assessments, instructional materials, and digital learning resources.</p>
+    </article>
+    <article class="card">
+      <div class="project-number">05</div>
+      <h3>Quality Assurance & Institutional Development</h3>
+      <p>Contributed to quality assurance frameworks, institutional documentation, operational standards, and planning initiatives.</p>
+    </article>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-label">05 / Education & Training</div>
+  <h2>Academic Background</h2>
+  <div class="education">
+    <h3>Bachelor of Secondary Education – Physical Science</h3>
+    <p>Pangasinan State University – Asingan Campus</p>
+    <p class="date">2013 – 2018</p>
+  </div>
+  <h3 style="color:#58101F; margin-top:35px;">Professional Training</h3>
+  <ul>
+    <li>Introduction to Open and Distance E-Learning</li>
+    <li>Strategic Planning in Open and Distance E-Learning</li>
+    <li>Technology in Teaching in Open and Distance E-Learning</li>
+    <li>Introduction to Data Analytics</li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label" style="color:#E8BD55;">06 / Get in Touch</div>
+  <h2>Let's Connect.</h2>
+  <p>For professional opportunities, collaborations, and inquiries:</p>
+  <p>Email: <a href="mailto:vhanalmonte@gmail.com">vhanalmonte@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/vanessa-a-ramoneda-8a13b7390/" target="_blank">Vanessa A. Ramoneda</a></p>
+  <p>Location: Tayug, Pangasinan, Philippines</p>
+</section>
+
+<footer>
+  © 2026 Vanessa Almonte Ramoneda. All rights reserved.
+</footer>
+
+</body>
+</html>
