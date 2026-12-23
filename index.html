@@ -7,135 +7,134 @@
 <title>Vanessa Almonte Ramoneda | Portfolio</title>
 <style>
 :root {
-  --burgundy: #58101F;
-  --gold: #E8BD55;
-  --cream: #F8F5EF;
-  --dark: #292929;
-  --muted: #716B67;
+  --burgundy:#58101F;
+  --gold:#E8BD55;
+  --cream:#F8F5EF;
+  --dark:#292929;
+  --muted:#716B67;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  color: var(--dark);
-  background: var(--cream);
-  line-height: 1.7;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  color:var(--dark);
+  background:var(--cream);
+  line-height:1.7;
 }
-nav {
-  background: var(--burgundy);
-  color: white;
-  padding: 18px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
+nav{
+  background:var(--burgundy);
+  color:white;
+  padding:18px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
 }
-.brand { font-weight: bold; letter-spacing: 1px; }
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 14px;
+.brand{font-weight:bold;letter-spacing:1px}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:18px;
+  font-size:14px;
 }
-nav a:hover { color: var(--gold); }
-.hero {
-  background: var(--burgundy);
-  color: white;
-  padding: 105px 10% 115px;
+nav a:hover{color:var(--gold)}
+.hero{
+  background:var(--burgundy);
+  color:white;
+  padding:85px 10%;
 }
-.hero small {
-  color: var(--gold);
-  letter-spacing: 3px;
-  text-transform: uppercase;
+.hero-content{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:55px;
+  max-width:1150px;
+  margin:auto;
 }
-.hero h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(42px, 7vw, 72px);
-  line-height: 1.1;
-  max-width: 850px;
-  margin: 20px 0;
+.hero-text{flex:1}
+.hero small{
+  color:var(--gold);
+  letter-spacing:3px;
+  text-transform:uppercase;
 }
-.hero p {
-  max-width: 680px;
-  color: #eee2df;
-  font-size: 17px;
+.hero h1{
+  font-family:Georgia,serif;
+  font-size:clamp(40px,6vw,68px);
+  line-height:1.1;
+  margin:20px 0;
 }
-.hero .specialties {
-  color: var(--gold);
-  font-size: 14px;
-  letter-spacing: 1px;
-  margin-top: 28px;
+.hero p{color:#eee2df;max-width:650px;font-size:17px}
+.hero .specialties{color:var(--gold);font-size:13px;letter-spacing:1px;margin-top:25px}
+.profile-frame{
+  width:320px;
+  height:390px;
+  flex-shrink:0;
+  border:5px solid var(--gold);
+  border-radius:5px;
+  overflow:hidden;
+  background:#eee;
 }
-section { padding: 75px 10%; }
-.section-label {
-  color: var(--burgundy);
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 12px;
-  font-weight: bold;
+.profile-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
 }
-h2 {
-  font-family: Georgia, serif;
-  font-size: 36px;
-  color: var(--burgundy);
-  margin: 8px 0 28px;
+section{padding:75px 10%}
+.section-label{
+  color:var(--burgundy);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:bold;
 }
-.intro { max-width: 850px; font-size: 18px; }
-.light { background: white; }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 22px;
+h2{
+  font-family:Georgia,serif;
+  font-size:36px;
+  color:var(--burgundy);
+  margin:8px 0 28px;
 }
-.card {
-  background: white;
-  padding: 26px;
-  border-top: 3px solid var(--gold);
-  box-shadow: 0 5px 20px #00000008;
+.intro{max-width:850px;font-size:18px}
+.light{background:white}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:22px;
 }
-.light .card { background: var(--cream); }
-.card h3 { color: var(--burgundy); margin-top: 0; }
-.date { color: var(--muted); font-size: 14px; }
-ul { padding-left: 20px; }
-li { margin-bottom: 8px; }
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+.card{
+  background:white;
+  padding:26px;
+  border-top:3px solid var(--gold);
+  box-shadow:0 5px 20px #00000008;
 }
-.skills span {
-  background: white;
-  border: 1px solid #e7ded4;
-  padding: 9px 15px;
-  font-size: 14px;
+.light .card{background:var(--cream)}
+.card h3{color:var(--burgundy);margin-top:0}
+.date{color:var(--muted);font-size:14px}
+ul{padding-left:20px}
+li{margin-bottom:8px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{
+  background:white;
+  border:1px solid #e7ded4;
+  padding:9px 15px;
+  font-size:14px;
 }
-.project-number {
-  color: var(--gold);
-  font-family: Georgia, serif;
-  font-size: 28px;
-}
-.education { border-left: 3px solid var(--gold); padding-left: 22px; }
-.contact {
-  background: var(--burgundy);
-  color: white;
-}
-.contact h2 { color: white; }
-.contact a { color: var(--gold); text-decoration: none; }
-.contact p { margin: 10px 0; }
-footer {
-  background: #350912;
-  color: #e8d9d7;
-  text-align: center;
-  padding: 22px;
-  font-size: 13px;
-}
-@media(max-width:650px) {
-  nav { padding: 18px 6%; }
-  nav a { margin: 0 10px 0 0; }
-  .hero { padding: 75px 7%; }
-  section { padding: 55px 7%; }
+.project-number{color:var(--gold);font-family:Georgia,serif;font-size:28px}
+.education{border-left:3px solid var(--gold);padding-left:22px}
+.contact{background:var(--burgundy);color:white}
+.contact h2{color:white}
+.contact a{color:var(--gold);text-decoration:none}
+.contact p{margin:10px 0}
+footer{background:#350912;color:#e8d9d7;text-align:center;padding:22px;font-size:13px}
+@media(max-width:750px){
+  .hero-content{flex-direction:column-reverse;text-align:center}
+  .profile-frame{width:240px;height:290px}
+  .hero p{margin-left:auto;margin-right:auto}
+  nav{justify-content:center}
+  nav a{margin:0 8px}
+  section{padding:55px 7%}
 }
 </style>
 </head>
@@ -146,23 +145,33 @@ footer {
   <div>
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
 
 <header class="hero">
-  <small>Professional Portfolio</small>
-  <h1>Vanessa Almonte Ramoneda</h1>
-  <p>
-    Program and Operations Professional with experience in institutional
-    administration, project development, information management, digital
-    systems, and organizational initiatives.
-  </p>
-  <p class="specialties">
-    PROGRAM DEVELOPMENT &nbsp;|&nbsp; PROJECT COORDINATION &nbsp;|&nbsp;
-    DIGITAL SYSTEMS &nbsp;|&nbsp; ADMINISTRATIVE OPERATIONS
-  </p>
+  <div class="hero-content">
+    <div class="hero-text">
+      <small>Professional Portfolio</small>
+      <h1>Vanessa Almonte Ramoneda</h1>
+      <p>
+        Program and Operations Professional with experience in institutional
+        administration, project development, information management, digital
+        systems, and organizational initiatives.
+      </p>
+      <p class="specialties">
+        PROGRAM DEVELOPMENT | PROJECT COORDINATION | DIGITAL SYSTEMS |
+        ADMINISTRATIVE OPERATIONS | DIGITAL COMMUNICATIONS
+      </p>
+    </div>
+
+    <div class="profile-frame">
+      <img src="Van%20formal%20picture.jfif"
+           alt="Vanessa Almonte Ramoneda">
+    </div>
+  </div>
 </header>
 
 <section id="about">
@@ -283,7 +292,7 @@ footer {
     <p>Pangasinan State University – Asingan Campus</p>
     <p class="date">2013 – 2018</p>
   </div>
-  <h3 style="color:#58101F; margin-top:35px;">Professional Training</h3>
+  <h3 style="color:#58101F;margin-top:35px;">Professional Training</h3>
   <ul>
     <li>Introduction to Open and Distance E-Learning</li>
     <li>Strategic Planning in Open and Distance E-Learning</li>
